@@ -1,0 +1,25 @@
+{
+  "name": "file-uploader",
+  "displayName": "File Uploader",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "activationEvents": [
+    "onCommand:fileUploader.login",
+    "onCommand:fileUploader.uploadFile"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "fileUploader.login",
+        "title": "Login to Dashboard"
+      },
+      {
+        "command": "fileUploader.uploadFile",
+        "title": "Upload File to Dashboard"
+      }
+    ]
+  },
+  "main": "./out/extension.js"
+}
